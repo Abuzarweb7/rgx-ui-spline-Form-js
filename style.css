@@ -1,0 +1,134 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column; 
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(#d4d5e5);
+      padding: 20px;
+      gap: 25px;
+    }
+
+    /* 🔹 Robot Box */
+    .spline {
+      width: 100%;
+      max-width: 500px;
+      height: 350px;
+      border-radius: 16px;
+      overflow: hidden;
+      
+    }
+
+    .spline spline-viewer {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* 🔹 Form */
+    .form-wrapper {
+      width: 100%;
+      max-width: 420px;
+      background: rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+      transition: 0.3s ease-in-out;
+    }
+
+    .form-wrapper:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .form-wrapper h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 26px;
+      font-weight: 700;
+      color: #38bdf8;
+      text-shadow: 0 0 15px rgba(56, 189, 248, 0.6);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: #87bbff;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 14px 16px;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      outline: none;
+      box-shadow: inset 2px 2px 5px rgba(0,0,0,0.4),
+                  inset -2px -2px 5px rgba(255,255,255,0.05);
+      transition: 0.3s ease;
+    }
+
+    .form-group input:focus {
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid #38bdf8;
+      box-shadow: 0 0 15px rgba(56, 189, 248, 0.8);
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      background: linear-gradient(135deg, #06b6d4, #3b82f6);
+      color: white;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(59,130,246,0.5);
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #0891b2, #2563eb);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(56,189,248,0.7);
+    }
+
+    
+    @media (max-width: 600px) {
+      .spline {
+        max-width: 300px;
+        height: 250px;
+      }
+
+      .form-wrapper {
+        padding: 20px;
+      }
+
+      .form-wrapper h1 {
+        font-size: 22px;
+      }
+
+      button {
+        font-size: 15px;
+        padding: 12px;
+      }
+    }
