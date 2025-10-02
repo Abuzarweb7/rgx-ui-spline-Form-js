@@ -23,7 +23,7 @@ function userForm(){
         Swal.fire({
   icon: "error",
   title: "Oops...",
-  text: "Plzz correct your Email!",
+  text: "Please enter a valid email address !",
   footer: '<a href="#">Why do I have this issue?</a>'
 });
     }
@@ -31,7 +31,7 @@ function userForm(){
         Swal.fire({
   icon: "error",
   title: "Oops...",
-  text: "Plzz correct your Age!",
+  text: "You must be at least 18 years old!",
   footer: '<a href="#">Why do I have this issue?</a>'
 });
     }
@@ -39,7 +39,7 @@ function userForm(){
         Swal.fire({
   icon: "error",
   title: "Oops...",
-  text: "Plzz correct your Phone Number!",
+  text: "Please enter a valid Pakistani phone number!",
   footer: '<a href="#">Why do I have this issue?</a>'
 });
     }
